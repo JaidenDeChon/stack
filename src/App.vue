@@ -44,7 +44,7 @@ export default {
 
 <style lang="sass">
 
-@import './assets/css/themes.sass'
+@use './assets/css/themes' as *
 @import './assets/css/hamburgers.css'
 
 html, body

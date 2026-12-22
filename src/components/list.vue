@@ -68,7 +68,7 @@ export default {
 
 <style lang="sass">
 
-@import '../assets/css/themes.sass'
+@use '../assets/css/themes' as *
 
 .list-container
 

@@ -58,8 +58,6 @@
 
 				margin: 0
 
-		.copyright-container
-
 		.links-container
 
 			text-align: right
