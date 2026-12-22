@@ -60,7 +60,7 @@ export default {
 
 <style scoped lang="sass">
 
-@import '../assets/css/themes.sass'
+@use '../assets/css/themes' as *
 
 .new-todo-container
 

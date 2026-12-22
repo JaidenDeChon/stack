@@ -121,7 +121,7 @@
 
 <style lang="sass">
 
-	@import '../assets/css/themes.sass'
+	@use '../assets/css/themes' as *
 
 	.nav-container
 
@@ -253,8 +253,6 @@
 			.menu-entry
 				&:hover
 					background-color: $dark-2-special-2
-				&.is-active
-					&:hover
 
 	// Landscape standard tablets, lo-res laptops and desktops
 	@media (min-width: 801px)
